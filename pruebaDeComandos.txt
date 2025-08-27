@@ -1,0 +1,16 @@
+Esto es una prueba para ir viendo como funcionan los comandos basicos de GIT. Voy a poner comandos basicos. Despues 
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu@email"
+git config --list        # ver configuraciones
+git init                 # inicializar repo en carpeta actual
+git clone <url>          # clonar repo existente
+git status               # muestra archivos nuevos, modificados, staged
+git diff                 # muestra cambios NO agregados
+git diff --staged        # muestra cambios ya agregados
+git add archivo.txt      # agregar archivo al área de preparación (staging)
+git add .                # agregar todos los cambios
+git commit -m "mensaje"  # crear commit con mensaje
+git log                  # historial detallado
+git log --oneline        # historial compacto
+git show <hash>          # ver detalles de un commit específico
+
